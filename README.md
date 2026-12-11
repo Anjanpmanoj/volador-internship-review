@@ -1,47 +1,21 @@
-# Volador Aerospace — Internship Learning and Review
+# Volador Aerospace — Internship Review
 
-## Overview
+**Anjan P Manoj | December 2026**
 
-This repository documents the learning, experimentation and technical review undertaken during the first two weeks of my internship at Volador Aerospace.
+This repository records the learning and review undertaken during the first two weeks of my internship. It covers repository familiarization, environment setup, Git, image preprocessing, generic model interfaces, evaluation concepts and simulation familiarization.
 
-## Topics Covered
+## Repository contents
 
-- Repository structure and software architecture
-- Python environment setup
-- Git and version control
-- Input data flow and image preprocessing
-- Generic model loading and inference interfaces
-- Model evaluation concepts
-- Simulation environment familiarization
-- Testing, logging and error handling
-- Technical documentation
+| Path | Description |
+| --- | --- |
+| `reports/` | Internship task reports and recorded observations. |
+| `inference_engine/` | Setup notes for the independent everyday-object inference exercise. |
+| `gazebo/` | Setup notes for a standalone simulator demonstration. |
+| [REPOSITORY.md](REPOSITORY.md) | Repository map, setup notes, review of tests, logging and error handling, and questions for the mentor. |
 
-## Repository Structure
+## Getting started
 
-| Directory | Description |
-|---|---|
-| `docs/` | Repository review, setup notes and mentor questions |
-| `reports/` | Approved internship task reports |
-| `generic_demo/` | Independent educational examples |
-| `evidence/` | Approved screenshots and execution logs |
+- [Independent inference exercise](inference_engine/README.md)
+- [Standalone Gazebo exercise](gazebo/README.md)
 
-## Environment
-
-- Windows and PowerShell
-- WSL2 — Ubuntu 22.04
-- Python 3.11
-- Google Colab
-- PyTorch
-- ONNX Runtime
-- ROS 2 Humble
-- Gazebo Fortress
-
-## Review Status
-
-The first two weeks focused on learning, documentation and review. Execution evidence is distinguished from proposed or unperformed tests.
-
-## Author
-
-Anjan P Manoj
-
-Volador Aerospace Internship — December 2026
+The reports describe work performed during the internship. The executable company-specific assets are kept separately under the company's approved access and sharing arrangements. The documentation repository does not claim to contain a complete ROS 2 workspace or a deployed system.
